@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Product list with cart</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="left">
+      <div>
+        <h1 class="dessert">Desserts</h1>
+      <div class="grid">
+        <div class="box1">
+          <div class="container">
+            <img
+              src="assets/images/image-waffle-desktop.jpg"
+              alt=""
+              class="img1"
+            />
+            <button class="addtocard">
+              <img
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+                class="cartimg"
+              />
+              Add to Card
+            </button>
+              <button class="activebutton"><img src="assets/images/icon-decrement-quantity.svg" alt="" class="minus">
+              <span class="range">1</span>
+            <img src="assets/images/icon-increment-quantity.svg" alt="" class="plus"></button>
+            <div class="words">
+              <span>Waffle</span>
+              <h3>Waffle with Berries</h3>
+              <h4>$6.50</h3>
+            </div>
+          </div>
+        </div>
+        <div class="box1">
+          <div>
+            <img
+              src="assets/images/image-creme-brulee-desktop.jpg"
+              alt=""
+              class="img1"
+            />
+            <button class="addtocard">
+              <img
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+                class="cartimg"
+              />
+              Add to Card
+            </button>
+            <button class="activebutton"><img src="assets/images/icon-decrement-quantity.svg" alt="" class="minus">
+              <span class="range">1</span>
+            <img src="assets/images/icon-increment-quantity.svg" alt="" class="plus"></button>
+            <div class="words">
+              <span>Creme Bruelee</span>
+              <h3>Vanilla bean crem bruilee</h3>
+              <h4>$7.00</h3>
+            </div>
+          </div>
+        </div>
+        <div class="box1">
+          <div>
+            <img
+              src="assets/images/image-macaron-desktop.jpg"
+              alt=""
+              class="img1"
+            />
+            <button class="addtocard">
+              <img
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+                class="cartimg"
+              />
+              Add to Card
+            </button>
+            <button class="activebutton"><img src="assets/images/icon-decrement-quantity.svg" alt="" class="minus">
+              <span class="range">1</span>
+            <img src="assets/images/icon-increment-quantity.svg" alt="" class="plus"></button>
+            <div class="words">
+              <span>Macaron</span>
+              <h3>Macaron Mix of Five</h3>
+              <h4>$8.00</h3>
+            </div>
+          </div>
+        </div>
+        <div class="box1">
+          <div>
+            <img
+              src="assets/images/image-tiramisu-desktop.jpg"
+              alt=""
+              class="img1"
+            />
+            <button class="addtocard">
+              <img
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+                class="cartimg"
+              />
+              Add to Card
+            </button>
+            <button class="activebutton"><img src="assets/images/icon-decrement-quantity.svg" alt="" class="minus">
+              <span class="range">1</span>
+            <img src="assets/images/icon-increment-quantity.svg" alt="" class="plus"></button>
+            <div class="words">
+              <span>Tiramisu</span>
+              <h3>Classic Tiramisu</h3>
+              <h4>$5.50</h3>
+            </div>
+          </div>
+        </div>
+        <div class="box1">
+          <div>
+            <img
+              src="assets/images/image-baklava-desktop.jpg"
+              alt=""
+              class="img1"
+            />
+            <button class="addtocard">
+              <img
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+                class="cartimg"
+              />
+              Add to Card
+            </button>
+            <button class="activebutton"><img src="assets/images/icon-decrement-quantity.svg" alt="" class="minus">
+              <span class="range">1</span>
+            <img src="assets/images/icon-increment-quantity.svg" alt="" class="plus"></button>
+            <div class="words">
+              <span>Baklava</span>
+              <h3>Pistacho Baklava</h3>
+              <h4>$4.00</h3>
+            </div>
+          </div>
+        </div>
+        <div class="box1">
+          <div>
+            <img
+              src="assets/images/image-meringue-desktop.jpg"
+              alt=""
+              class="img1"
+            />
+            <button class="addtocard">
+              <img
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+                class="cartimg"
+              />
+              Add to Card
+            </button>
+            <button class="activebutton"><img src="assets/images/icon-decrement-quantity.svg" alt="" class="minus">
+              <span class="range">1</span>
+            <img src="assets/images/icon-increment-quantity.svg" alt="" class="plus"></button>
+            <div class="words">
+              <span>Pie</span>
+              <h3>Limon Merengue Pie</h3>
+              <h4>$5.00</h3>
+            </div>
+          </div>
+        </div>
+        <div class="box1">
+          <div>
+            <img
+              src="assets/images/image-cake-desktop.jpg"
+              alt=""
+              class="img1"
+            />
+            <button class="addtocard">
+              <img
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+                class="cartimg"
+              />
+              Add to Card
+            </button>
+            <button class="activebutton"><img src="assets/images/icon-decrement-quantity.svg" alt="" class="minus">
+              <span class="range">1</span>
+            <img src="assets/images/icon-increment-quantity.svg" alt="" class="plus"></button>
+            <div class="words">
+              <span>Cake</span>
+              <h3>Red Velvet Cake</h3>
+              <h4>$4.50</h3>
+            </div>
+          </div>
+        </div>
+        <div class="box1">
+          <div>
+            <img
+              src="assets/images/image-brownie-desktop.jpg"
+              alt=""
+              class="img1"
+            />
+            <button class="addtocard">
+              <img
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+                class="cartimg"
+              />
+              Add to Card
+            </button>
+            <button class="activebutton"><img src="assets/images/icon-decrement-quantity.svg" alt="" class="minus">
+              <span class="range">1</span>
+            <img src="assets/images/icon-increment-quantity.svg" alt="" class="plus"></button>
+            <div class="words">
+              <span>Brownie</span>
+              <h3>Salted Caramel Brownie</h3>
+              <h4>$5.50</h3>
+            </div>
+          </div>
+        </div>
+        <div class="box1">
+          <div>
+            <img
+              src="assets/images/image-panna-cotta-desktop.jpg"
+              alt=""
+              class="img1"
+            />
+            <button class="addtocard">
+              <img
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+                class="cartimg"
+              />
+              Add to Card
+            </button>
+            <button class="activebutton"><img src="assets/images/icon-decrement-quantity.svg" alt="" class="minus">
+              <span class="range">1</span>
+            <img src="assets/images/icon-increment-quantity.svg" alt="" class="plus"></button>
+            <div class="words">
+              <span>Panna Cotta</span>
+              <h3>Vanilla Panna Cotta</h3>
+              <h4>$6.50</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+      <div class="count">
+        <h1 >Your card <span class="numberorder">(0)</span></h1>
+        <img src="assets/images/illustration-empty-cart.svg" alt="" class="empty">
+        <p class="myorders">Your added items will appear here</p>
+      </div>
+    </div>
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </div>
+  </body>
+  <script src="index.js">
+  </script>
+</html>
